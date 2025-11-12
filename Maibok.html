@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ลิงก์ลับ</title>
+  <style>
+    body {
+      background: #111;
+      color: #fff;
+      font-family: sans-serif;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+      transition: background 0.3s, color 0.3s;
+    }
+    a.white-link {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.5rem;
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 12px 20px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    a.white-link:hover {
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <a href="#" class="white-link" onclick="showSecret(event)">กดดู</a>
+
+  <script>
+    function showSecret(e) {
+      e.preventDefault();
+      // เปลี่ยนเป็นหน้าขาวพร้อมข้อความ
+      document.body.style.background = "#fff";
+      document.body.style.color = "#000";
+      document.body.innerHTML = "<div style='font-size:2rem;'>ไม่บอก</div>";
+    }
+  </script>
+</body>
+</html>
